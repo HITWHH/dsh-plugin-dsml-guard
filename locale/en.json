@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSML recovery guard",
+    "description": "Filters DSML control markup leaked into text by OpenAI-compatible gateways before it enters session history. Strips tags without synthesizing tool calls, and retries a clean request when no structured tool call exists. The root cause remains upstream.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="DSML recovery guard">
+  <path d="M18 3.2 30 7.4v9.1c0 7.1-4.7 12.6-12 15.3C10.7 29.1 6 23.6 6 16.5V7.4L18 3.2Z" fill="#203044" stroke="#6f8bab" stroke-width="1.6"/>
+  <path d="M12.5 13.2 10 18l2.5 4.8M23.5 13.2 26 18l-2.5 4.8" fill="none" stroke="#9fb6cf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.4 12.4 15.8 19h4.2l-3.4 5.6" fill="none" stroke="#f2b544" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="18" r="14.4" fill="none" stroke="#4c9aff" stroke-width="1.2" opacity="0.7" stroke-dasharray="2.6 3.4"/>
+</svg>

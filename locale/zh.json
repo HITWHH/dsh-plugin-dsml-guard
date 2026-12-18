@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSML 恢复守卫",
+    "description": "在 OpenAI 兼容网关把 DSML 控制标记泄漏到正文时，于进入会话历史之前过滤这些标记。只剥除标签、不合成工具调用；没有结构化工具调用时重试一次干净请求。根因仍在上游。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
